@@ -1,0 +1,5 @@
+﻿# Nunca subir la llave ni el manifiesto legible
+llave_pack.txt
+ultimo_manifiesto.json
+historial_quitados.json
+*.log
